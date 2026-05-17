@@ -1,0 +1,23 @@
+{
+  "name": "playwright-gofive",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test --project=chromium",
+    "posttest": "node scripts/collect-videos.mjs",
+    "test:all": "playwright test && node scripts/collect-videos.mjs",
+    "test:live": "playwright test --grep @live --project=live-e2e",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed --project=chromium",
+    "videos:collect": "node scripts/collect-videos.mjs",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0"
+  }
+}
